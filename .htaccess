@@ -1,0 +1,6 @@
+Options -MultiViews
+RewriteEngine On
+
+# Redirect all requests to the public/ folder
+RewriteRule ^$ public/ [L]
+RewriteRule ^((?!public/).*)$ public/$1 [L,NC]
